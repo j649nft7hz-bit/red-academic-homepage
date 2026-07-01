@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>学科引领，科教融汇，数智赋能 · 国家级教学成果奖申报佐证</title>
+  <meta name="description" content="财经院校管理科学与工程类专业建设创新实践——2026年高等教育（本科）国家教学成果奖申报佐证网站" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans SC"', '"PingFang SC"', '"Microsoft YaHei"', 'system-ui', 'sans-serif'],
+            serif: ['"Noto Serif SC"', '"STSong"', '"SimSun"', 'Georgia', 'serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    :root {
+      --red-900: #1A0505;
+      --red-800: #4A0E0E;
+      --red-700: #6B1515;
+      --red-600: #7A1A1A;
+      --red-500: #8B1A1A;
+      --red-400: #9B1515;
+      --red-300: #C41E1E;
+      --red-200: #C44;
+      --gold-500: #B5654A;
+      --gold-400: #D4886B;
+      --gold-300: #E8A87C;
+      --gold-200: #F5D0A0;
+      --gold-100: #F5E0D0;
+      --gold-dim: #E8C8B8;
+      --paper: #F5F0EB;
+      --paper-warm: #FAF5F2;
+      --card-bg: #FFF8F6;
+      --white: #FFFFFF;
+      --text-dark: #4A1010;
+      --text-soft: #997070;
+      --text-dim: #D0B8B0;
+      --text-muted: #B09890;
+      --border-light: #E8D0D0;
+      --border-warm: #F0E0E0;
+      --stat-bg: #200808;
+      --stat-border: rgba(196, 136, 107, 0.13);
+      --hero-stats-bg: #2A0A0A;
+      --hero-stats-border: rgba(196, 136, 107, 0.27);
+      --btn-slate: #3A3038;
+      --btn-dark-border: rgba(196, 136, 107, 0.27);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      font-family: '"Noto Sans SC"', '"PingFang SC"', '"Microsoft YaHei"', system-ui, sans-serif;
+      color: var(--text-dark);
+      background: var(--paper);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .font-serif { font-family: '"Noto Serif SC"', '"STSong"', '"SimSun"', Georgia, serif; }
+
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      width: 100%;
+      height: 100%;
+      background: url('hero-bg.jpg') no-repeat center / cover;
+      animation: heroFloat 34s ease-in-out infinite alternate;
+    }
+
+    @keyframes heroFloat {
+      from { transform: scale(1.08); }
+      to { transform: scale(1.13) translate(-2.8%, -3.4%); }
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(180deg, rgba(7,14,26,0.10) 0%, rgba(7,14,26,0.04) 48%, rgba(7,14,26,0.22) 100%),
+        radial-gradient(1100px 720px at 50% 42%, transparent 60%, rgba(7,14,26,0.16) 100%);
+    }
+
+    .hero-gradient {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(180deg, rgba(90,10,10,0.92) 0%, rgba(60,8,8,0.75) 35%, rgba(40,5,5,0.45) 65%, rgba(20,2,2,0.15) 85%, transparent 100%);
+    }
+
+    .footer-gradient {
+      background: linear-gradient(160deg, var(--red-800) 0%, var(--red-900) 100%);
+    }
+
+    .btn-red {
+      background: linear-gradient(180deg, var(--red-300) 0%, var(--red-400) 52%, var(--red-600) 100%);
+      color: #FEE0D0;
+      border: 1px solid rgba(255, 102, 85, 0.53);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.26), inset 0 -2px 4px rgba(0,0,0,0.34), 0 10px 26px rgba(81,26,35,0.45);
+      text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+      transition: transform 0.2s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-red:hover {
+      transform: translateY(-2px);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.32), 0 16px 34px rgba(81,26,35,0.55);
+    }
+
+    .btn-slate {
+      background: #3A3038;
+      color: #E0D8D0;
+      border: 1px solid rgba(196, 136, 107, 0.27);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-slate:hover {
+      transform: translateY(-2px);
+      border-color: rgba(245, 208, 160, 0.5);
+    }
+
+    .hero-badge {
+      background: var(--red-700);
+      border: 1px solid var(--red-200);
+      box-shadow: inset 0 1px 0.5px rgba(255,255,255,0.22), 0 6px 22px rgba(0,0,0,0.4);
+    }
+
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 22px rgba(11,22,38,0.10);
+      border-color: var(--gold-200);
+    }
+
+    .gradient-text {
+      background: linear-gradient(180deg, var(--gold-200) 8%, var(--gold-400) 55%, var(--gold-500) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 5px rgba(0,0,0,0.6)) saturate(1.12);
+    }
+
+    .hero-title-shadow {
+      text-shadow: 0 2px 10px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.6);
+    }
+
+    .nav-link {
+      color: var(--text-dim);
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover { color: var(--white); }
+    .nav-link.active {
+      color: var(--red-500);
+      background: linear-gradient(135deg, var(--gold-300), var(--gold-400));
+      font-weight: 600;
+    }
+
+    .stat-card {
+      background: linear-gradient(160deg, rgba(18,32,52,0.52), rgba(8,15,27,0.58));
+      border-right: 1px solid var(--stat-border);
+    }
+
+    .stat-card:last-child { border-right: none; }
+
+    @media (max-width: 768px) {
+      .hero-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stat-card:nth-child(2n) { border-right: none; }
+      .stat-card:nth-child(1n+3) { border-bottom: none; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats-grid {
+        grid-template-columns: repeat(1, 1fr);
+      }
+      .stat-card { border-right: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="sticky top-0 z-50 h-[72px]" style="background: rgba(139, 26, 26, 0.92); backdrop-filter: saturate(140%) blur(10px); border-bottom: 1px solid rgba(245, 208, 160, 0.28);">
+    <div class="max-w-[1200px] mx-auto h-full px-6 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-3 no-underline min-w-0">
+        <div class="w-11 h-11 rounded-lg flex items-center justify-center flex-shrink-0" style="background: var(--red-300);">
+          <span class="text-white font-bold text-lg font-serif">管</span>
+        </div>
+        <span class="text-white font-bold text-[15px] font-serif whitespace-nowrap hidden sm:block">管理科学与工程学院</span>
+      </a>
+
+      <!-- Mobile menu button -->
+      <button id="menuToggle" class="sm:hidden flex flex-col justify-center items-center gap-[5px] w-[42px] h-[42px]" aria-label="展开菜单">
+        <span class="block w-[22px] h-[2px] rounded-sm" style="background: var(--gold-400);"></span>
+        <span class="block w-[22px] h-[2px] rounded-sm" style="background: var(--gold-400);"></span>
+        <span class="block w-[22px] h-[2px] rounded-sm" style="background: var(--gold-400);"></span>
+      </button>
+
+      <!-- Nav -->
+      <nav id="mainNav" class="hidden sm:flex items-center gap-1">
+        <a href="#" class="nav-link active px-3 py-2 rounded-full text-sm">首页</a>
+        <a href="#" class="nav-link px-3 py-2 rounded-full text-sm">成果概览</a>
+        <a href="#" class="nav-link px-3 py-2 rounded-full text-sm">佐证材料库</a>
+        <a href="#" class="nav-link px-3 py-2 rounded-full text-sm">时间线</a>
+        <a href="#" class="nav-link px-3 py-2 rounded-full text-sm">视频</a>
+        <a href="#" class="nav-link px-3 py-2 rounded-full text-sm hidden lg:inline">团队与单位</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero-section min-h-[calc(100vh-72px)] flex items-center justify-center py-10 px-6 md:py-16" style="color: #EEF2F8;">
+    <div class="hero-bg-img"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-gradient"></div>
+    <div class="relative z-[3] w-full max-w-[1100px] mx-auto text-center">
+      <!-- Badge -->
+      <div class="hero-badge inline-flex items-center gap-[9px] px-[22px] py-[9px] rounded-full text-[13px] font-medium mb-8" style="color: #F4EAD0; letter-spacing: 0.06em;">
+        <span class="text-[9px]" style="color: var(--gold-400);">◆</span>
+        <span style="color: var(--gold-200); font-weight: 700;">国家级教学成果奖申报佐证</span>
+      </div>
+
+      <!-- Headline -->
+      <div class="font-serif mb-6">
+        <span class="gradient-text block font-bold text-[32px] sm:text-[48px] md:text-[56px] leading-[1.2] mb-3 tracking-[0.03em]">
+          学科引领，科教融汇，数智赋能
+        </span>
+        <span class="block font-semibold text-[20px] sm:text-[28px] md:text-[36px] text-white leading-[1.3] hero-title-shadow">
+          财经院校管理科学与工程类专业建设创新实践
+        </span>
+      </div>
+
+      <!-- Description -->
+      <p class="text-[14px] md:text-[15px] max-w-[680px] mx-auto mb-10 leading-[1.85]" style="color: var(--gold-dim); text-shadow: 0 0 12px rgba(8,14,24,0.7), 0 0 24px rgba(8,14,24,0.55);">
+        以学科建设为引领，以科教融汇为路径，以数智赋能为手段，构建财经院校管科人才培养新范式
+      </p>
+
+      <!-- Stats Grid -->
+      <div class="hero-stats-grid grid grid-cols-5 sm:grid-cols-5 max-w-[1040px] mx-auto mb-12 rounded-[18px] overflow-hidden border" style="border-color: rgba(245, 208, 160, 0.26); box-shadow: 0 20px 48px rgba(4,9,18,0.46), inset 0 1px 1px rgba(255,255,255,0.14);">
+        <div class="stat-card flex flex-col items-center justify-center py-[22px] px-3 text-center">
+          <span class="font-serif text-[2rem] font-bold leading-none" style="color: var(--gold-400);">48</span>
+          <span class="text-[13px] mt-2" style="color: #C2CEDD;">教学改革项目</span>
+        </div>
+        <div class="stat-card flex flex-col items-center justify-center py-[22px] px-3 text-center">
+          <span class="font-serif text-[2rem] font-bold leading-none" style="color: var(--gold-400);">32</span>
+          <span class="text-[13px] mt-2" style="color: #C2CEDD;">支撑课程</span>
+        </div>
+        <div class="stat-card flex flex-col items-center justify-center py-[22px] px-3 text-center">
+          <span class="font-serif text-[2rem] font-bold leading-none" style="color: var(--gold-400);">156</span>
+          <span class="text-[13px] mt-2" style="color: #C2CEDD;">佐证材料文件</span>
+        </div>
+        <div class="stat-card flex flex-col items-center justify-center py-[22px] px-3 text-center">
+          <span class="font-serif text-[2rem] font-bold leading-none" style="color: var(--gold-400);">26</span>
+          <span class="text-[13px] mt-2" style="color: #C2CEDD;">获奖荣誉</span>
+        </div>
+        <div class="stat-card flex flex-col items-center justify-center py-[22px] px-3 text-center" style="border-right: none;">
+          <span class="font-serif text-[2rem] font-bold leading-none" style="color: var(--gold-400);">15</span>
+          <span class="text-[13px] mt-2" style="color: #C2CEDD;">团队成员</span>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="flex flex-wrap gap-4 justify-center">
+        <button class="btn-red inline-flex items-center gap-2 px-7 h-12 rounded-full text-[15px] font-semibold">
+          浏览成果概览
+        </button>
+        <button class="btn-slate inline-flex items-center gap-2 px-7 h-12 rounded-full text-[15px] font-semibold">
+          查看佐证材料
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 成果概览 ===== -->
+  <section class="bg-white py-16 md:py-20 px-6 flex flex-col items-center">
+    <div class="max-w-[1200px] w-full">
+      <!-- Section Head -->
+      <div class="text-center max-w-[820px] mx-auto mb-11">
+        <span class="inline-block text-[13px] font-semibold mb-3 tracking-[0.22em] uppercase" style="color: var(--red-200);">—— 成果概览 ——</span>
+        <h2 class="font-serif text-[28px] md:text-[32px] font-bold mb-3" style="color: var(--text-dark);">教学改革核心成果</h2>
+        <p class="text-[16px] max-w-[640px] mx-auto" style="color: var(--text-soft);">以学科引领、科教融汇、数智赋能为核心理念的全方位人才培养体系</p>
+      </div>
+
+      <!-- Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="card-hover rounded-xl p-8 flex flex-col gap-4 border" style="background: var(--card-bg); border-color: var(--border-light);">
+          <div class="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, var(--gold-400), var(--red-300));">
+            <span class="text-white font-bold text-sm">01</span>
+          </div>
+          <h3 class="font-serif text-[20px] font-bold" style="color: var(--text-dark);">教学改革项目</h3>
+          <p class="text-[14px] leading-relaxed" style="color: var(--text-soft);">承担48项教改项目，其中国家级教学改革项目12项，省部级项目22项，校级教改项目14项，形成系统化教改方案</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card-hover rounded-xl p-8 flex flex-col gap-4 border" style="background: var(--card-bg); border-color: var(--border-light);">
+          <div class="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, var(--gold-400), var(--red-300));">
+            <span class="text-white font-bold text-sm">02</span>
+          </div>
+          <h3 class="font-serif text-[20px] font-bold" style="color: var(--text-dark);">课程体系建设</h3>
+          <p class="text-[14px] leading-relaxed" style="color: var(--text-soft);">构建32门精品课程，形成跨学科课程群、实践课程群、数字素养课程群三大课程模块</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card-hover rounded-xl p-8 flex flex-col gap-4 border" style="background: var(--card-bg); border-color: var(--border-light);">
+          <div class="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, var(--gold-400), var(--red-300));">
+            <span class="text-white font-bold text-sm">03</span>
+          </div>
+          <h3 class="font-serif text-[20px] font-bold" style="color: var(--text-dark);">数智平台建设</h3>
+          <p class="text-[14px] leading-relaxed" style="color: var(--text-soft);">建设6大实验室平台，包括大数据分析实验室、人工智能实验室、智慧物流实验室等</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 特色亮点 ===== -->
+  <section class="py-0 md:pt-0 pb-16 md:pb-20 px-6 flex flex-col items-center" style="background: var(--paper-warm);">
+    <div class="max-w-[1200px] w-full">
+      <!-- Section Head with top padding -->
+      <div class="text-center max-w-[820px] mx-auto mb-11 pt-16 md:pt-20">
+        <span class="inline-block text-[13px] font-semibold mb-3 tracking-[0.22em] uppercase" style="color: var(--red-200);">—— 特色亮点 ——</span>
+        <h2 class="font-serif text-[28px] md:text-[32px] font-bold mb-3" style="color: var(--text-dark);">创新人才培养模式</h2>
+        <p class="text-[16px] max-w-[640px] mx-auto" style="color: var(--text-soft);">围绕学科交叉、产教融合、数字素养三大主线，打造特色化人才培养路径</p>
+      </div>
+
+      <!-- Feature Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Feature 1 -->
+        <div class="card-hover bg-white rounded-xl p-9 flex flex-col items-center gap-4 text-center border" style="border-color: var(--border-warm);">
+          <div class="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, var(--red-500), var(--red-300));">
+            <span class="text-xl" style="color: var(--gold-200);">◆</span>
+          </div>
+          <h3 class="font-serif text-lg font-bold" style="color: var(--text-dark);">学科交叉融合</h3>
+          <p class="text-[14px] leading-relaxed" style="color: var(--text-soft);">打破院系壁垒，构建管理+数据+工程多学科交叉人才培养机制</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="card-hover bg-white rounded-xl p-9 flex flex-col items-center gap-4 text-center border" style="border-color: var(--border-warm);">
+          <div class="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, var(--red-500), var(--red-300));">
+            <span class="text-xl" style="color: var(--gold-200);">◆</span>
+          </div>
+          <h3 class="font-serif text-lg font-bold" style="color: var(--text-dark);">产教深度融合</h3>
+          <p class="text-[14px] leading-relaxed" style="color: var(--text-soft);">以项目驱动教学，校企共建实习基地12个、产业导师团队30人</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="card-hover bg-white rounded-xl p-9 flex flex-col items-center gap-4 text-center border" style="border-color: var(--border-warm);">
+          <div class="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, var(--red-500), var(--red-300));">
+            <span class="text-xl" style="color: var(--gold-200);">◆</span>
+          </div>
+          <h3 class="font-serif text-lg font-bold" style="color: var(--text-dark);">数智教育赋能</h3>
+          <p class="text-[14px] leading-relaxed" style="color: var(--text-soft);">引入AI、大数据工具，建成智慧教学平台，支持个性化学习路径</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer-gradient py-12 md:py-16 px-6 flex flex-col items-center" style="border-top: 1px solid rgba(245, 208, 160, 0.25);">
+    <div class="max-w-[1200px] w-full">
+      <div class="flex flex-col md:flex-row justify-between gap-8 mb-8">
+        <!-- Col 1 -->
+        <div class="flex flex-col gap-3 max-w-[320px]">
+          <a href="#" class="font-serif text-[16px] font-bold no-underline hover:opacity-80 transition-opacity" style="color: var(--gold-200);">东北财经大学</a>
+          <p class="text-[13px] m-0" style="color: var(--text-dim);">官网 <a href="#" class="no-underline" style="color: var(--gold-200);">www.dufe.edu.cn</a></p>
+          <p class="text-[13px] m-0" style="color: var(--text-muted);">辽宁省大连市沙河口区尖山街217号</p>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="flex flex-col gap-3 max-w-[320px]">
+          <a href="#" class="font-serif text-[16px] font-bold no-underline hover:opacity-80 transition-opacity" style="color: var(--gold-200);">管理科学与工程学院</a>
+          <p class="text-[13px] m-0" style="color: var(--text-dim);">官网 <a href="#" class="no-underline" style="color: var(--gold-200);">smse.dufe.edu.cn</a></p>
+          <p class="text-[13px] m-0" style="color: var(--text-muted);">邮箱 b22600@dufe.edu.cn</p>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="flex flex-col gap-2 items-start md:items-end">
+          <p class="text-[13px] m-0" style="color: var(--text-dim);">2026年高等教育（本科）</p>
+          <p class="text-[13px] m-0" style="color: var(--gold-200);">国家教学成果奖申报佐证材料</p>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="w-full h-px mb-6" style="background: rgba(196, 136, 107, 0.2);"></div>
+
+      <!-- Copyright -->
+      <p class="text-center text-[12px] m-0" style="color: var(--text-muted);">
+        © 2026 东北财经大学管理科学与工程学院 版权所有
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===== Mobile Menu Script ===== -->
+  <script>
+    (function() {
+      var menuToggle = document.getElementById('menuToggle');
+      var mainNav = document.getElementById('mainNav');
+      if (menuToggle && mainNav) {
+        menuToggle.addEventListener('click', function() {
+          var isOpen = mainNav.classList.contains('hidden');
+          if (isOpen) {
+            mainNav.classList.remove('hidden');
+            mainNav.classList.add('flex', 'flex-col', 'absolute', 'top-[72px]', 'left-0', 'right-0', 'px-6', 'py-4', 'gap-2');
+            mainNav.style.background = 'rgba(139, 26, 26, 0.98)';
+          } else {
+            mainNav.classList.add('hidden');
+            mainNav.classList.remove('flex', 'flex-col', 'absolute', 'top-[72px]', 'left-0', 'right-0', 'px-6', 'py-4');
+          }
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
